@@ -1,0 +1,169 @@
+{
+  "recipe": {
+    "title": "Mermelada de Fresa",
+
+    "slogan": "La esencia de Turrialba en cada receta, para entrar en mood Turrialbeño.",
+
+    "description": "En Turrialba, las mermeladas artesanales forman parte de la tradición local gracias a la abundancia de frutas frescas de la región. Durante años, las familias han preparado conservas caseras para aprovechar las cosechas y preservar sus sabores, convirtiéndolas en un símbolo de la cocina tradicional turrialbeña.",
+
+    "heroImage": "/images/hero2.png",
+
+    "recipeImage": "/images/resenia.png",
+
+    "ingredients": [
+      {
+        "name": "Fresas",
+        "amount": "500g / 3 tazas",
+        "image": "/images/Fresas.png",
+        "color": "pink-card"
+      },
+
+      {
+        "name": "Azúcar",
+        "amount": "250g / 1 taza",
+        "image": "/images/Azucar.png",
+        "color": "yellow-card"
+      },
+
+      {
+        "name": "Jugo de Limón",
+        "amount": "5ml / 1 cucharadita",
+        "image": "/images/Limon.png",
+        "color": "green-card"
+      },
+
+      {
+        "name": "Nota",
+
+        "amount": "Con estas proporciones se obtienen unos 400 g de mermelada; las cantidades pueden ajustarse si se mantiene la relación de ingredientes para asegurar la textura y el sabor.",
+
+        "image": "/images/nota.png",
+
+        "color": "pink-card",
+
+        "isNote": true
+      }
+    ],
+
+    "steps": [
+      {
+        "text": "Lavar bien las fresas y cortarlas en cuadrados pequeños.",
+
+        "image": "/images/paso1.png"
+      },
+
+      {
+        "text": "Colocar las fresas en una olla junto con azúcar y limón.",
+
+        "image": "/images/paso2.png"
+      },
+
+      {
+        "text": "Cocinar a fuego medio-alto, removiendo constantemente con una cuchara(preferiblemente de madera).",
+
+        "image": "/images/paso3.png"
+      },
+
+      {
+        "text": "Continuar la cocción hasta que la mezcla adquiera una textura espesa.",
+
+        "image": "/images/paso4.png"
+      },
+
+      {
+        "text": "Para verificar la consistencia, pasar la cuchara por el fondo de la olla; si se puede ver el fondo por unos segundos, la mermelada está lista.",
+
+        "image": "/images/paso5.png"
+      },
+
+      {
+        "text": "Retirar del fuego y dejar enfriar antes de almacenar.",
+
+        "image": "/images/paso6.png"
+      }
+    ]
+  },
+
+  "aboutCards": [
+    {
+      "title": "Don Pepe",
+
+      "image": "/images/don-pepe.png",
+
+      "description": "Creador de contenido y aventurero de 29 años, apasionado de la adrenalina y la gastronomía, cuya vitalidad desafía una imagen que proyecta mayor madurez.",
+
+      "socials": [
+        {
+          "icon": "/images/facebook.png",
+
+          "url": "https://facebook.com"
+        },
+
+        {
+          "icon": "/images/instagram.png",
+
+          "url": "https://instagram.com"
+        },
+
+        {
+          "icon": "/images/tiktok.png",
+
+          "url": "https://tiktok.com"
+        }
+      ]
+    },
+
+    {
+      "title": "elguche.com",
+
+      "image": "/images/elguche2.png",
+
+      "description": "Revista gastronómica en línea que reinventa platos tradicionales para un público joven y aficionado a la tecnología.",
+
+      "socials": [
+        {
+          "icon": "/images/facebook.png",
+
+          "url": "https://facebook.com"
+        },
+
+        {
+          "icon": "/images/instagram.png",
+
+          "url": "https://instagram.com"
+        },
+
+        {
+          "icon": "/images/tiktok.png",
+
+          "url": "https://tiktok.com"
+        }
+      ]
+    },
+
+    {
+      "title": "TurriMood",
+
+      "image": "/images/Logo2.png",
+
+      "description": "TurriMood es una alianza entre elguche.com y Don Pepe que busca resaltar la cultura de Turrialba mediante recetas y experiencias, impulsando a los productores locales y su identidad gastronómica.",
+
+      "socials": []
+    }
+  ],
+
+  "siteData": {
+    "logo": "/images/Logo2.png",
+
+    "backgroundImage": "/images/background.png"
+  },
+
+  "documents": {
+    "terms": "/pdf/terminos.pdf"
+  },
+  "modal": {
+  "bearImage": "/images/don-pepe.png",
+  "cheeseImage": "/images/elguche.png",
+  "logoImage": "/images/Logo2.png"
+}
+}
