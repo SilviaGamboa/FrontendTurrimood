@@ -32,7 +32,7 @@ function Footer({ documents }) {
 
         <div className="footer-column">
 
-          <a href="#receta">
+          <a href="#ingredientes">
             Receta
           </a>
 

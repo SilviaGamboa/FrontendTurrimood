@@ -2,7 +2,7 @@ function Ingredients({ recipe }) {
 
   return (
 
-    <section className="section">
+    <section className="section" id="ingredientes">
 
       <h2 className="title">
         Ingredientes
